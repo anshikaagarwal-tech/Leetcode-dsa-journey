@@ -35,6 +35,7 @@ A collection of my LeetCode solutions in Java, organized by DSA patterns to trac
 | [0344-reverse-string](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0796-rotate-string](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0796-rotate-string) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1768-merge-strings-alternately) |
 | [1927-sum-game](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1927-sum-game) |
 ## String Matching
@@ -163,6 +164,7 @@ A collection of my LeetCode solutions in Java, organized by DSA patterns to trac
 ## Math
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1927-sum-game](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1927-sum-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Game Theory
@@ -174,4 +176,12 @@ A collection of my LeetCode solutions in Java, organized by DSA patterns to trac
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0424-longest-repeating-character-replacement) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
