@@ -35,6 +35,7 @@ A collection of my LeetCode solutions in Java, organized by DSA patterns to trac
 | [0344-reverse-string](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0796-rotate-string](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0796-rotate-string) |
+| [1768-merge-strings-alternately](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1768-merge-strings-alternately) |
 | [1927-sum-game](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1927-sum-game) |
 ## String Matching
 |  |
@@ -60,6 +61,7 @@ A collection of my LeetCode solutions in Java, organized by DSA patterns to trac
 | [0455-assign-cookies](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/0977-squares-of-a-sorted-array) |
+| [1768-merge-strings-alternately](https://github.com/anshikaagarwal-tech/Leetcode-dsa-journey/tree/master/1768-merge-strings-alternately) |
 ## Sorting
 |  |
 | ------- |
